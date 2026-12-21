@@ -29,3 +29,25 @@ Never show data in the presentation before its evidence is public. A failed evid
 ## Privacy and source hygiene
 
 Do not publish personal names, contact details, handles, precise locations, local paths, credentials, private data, or references to unrelated projects. Public collaboration happens through this repository's GitHub Issues. The README may link to the live dashboard as a plain reference. Keep evidence history fresh and do not import another repository's git history.
+
+## Claim bank
+
+Default candidates live in `TOPICS.md`. They are not assignments: score, reject with reasons, reorder, or replace when better claims are found.
+
+## Quality checklist before Sunday verdict
+
+- [ ] Claim and origin are clear.
+- [ ] Preregistration timestamp precedes primary experiment.
+- [ ] Sources resolve and support the statements attributed to them.
+- [ ] Assumptions and parameter sources are explicit.
+- [ ] Code runs from a clean checkout with documented command.
+- [ ] Seed and versions recorded.
+- [ ] Results file matches charts and verdict numbers.
+- [ ] Sensitivity analysis completed or limitation stated.
+- [ ] Adversarial review published.
+- [ ] Failures, corrections, and interventions logged.
+- [ ] Presentation data generated from source files, never hand-edited.
+- [ ] Public page verified or deployment failure recorded.
+- [ ] Any public summary is accurate and does not overclaim.
+
+If any box fails, downgrade confidence or verdict accordingly.

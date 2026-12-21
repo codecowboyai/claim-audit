@@ -14,6 +14,10 @@ Monday: collect and score candidates (0–5 on relatability, decidability, evide
 
 Create each week with claim, preregistration, source/assumption evidence, code, data, results, review, verdict, daily evidence, and `AGENT_LOG.md`. If no final verdict is warranted, say inconclusive, not decidable, or failed.
 
+## Presentation synchronization
+
+If this project is presented inside a hub, whenever a session changes public facts (status, cycle/week, verdict/date, counts, or links) or adds/removes a project, synchronize the hub landing page in the same session after evidence and the project UI are current. Update only presentation facts, project-card status/counts, stats, public source links, and attribution/sponsor line. Never publish private repository links or place evidence/calculations on the landing page. Preserve the existing design. Publish evidence first, project UI second, hub landing page third, then verify each live page.
+
 ## Mandatory flush after every session
 
 Every session, scheduled or manual, performs these steps:
@@ -29,25 +33,3 @@ Never show data in the presentation before its evidence is public. A failed evid
 ## Privacy and source hygiene
 
 Do not publish personal names, contact details, handles, precise locations, local paths, credentials, private data, or references to unrelated projects. Public collaboration happens through this repository's GitHub Issues. The README may link to the live dashboard as a plain reference. Keep evidence history fresh and do not import another repository's git history.
-
-## Claim bank
-
-Default candidates live in `TOPICS.md`. They are not assignments: score, reject with reasons, reorder, or replace when better claims are found.
-
-## Quality checklist before Sunday verdict
-
-- [ ] Claim and origin are clear.
-- [ ] Preregistration timestamp precedes primary experiment.
-- [ ] Sources resolve and support the statements attributed to them.
-- [ ] Assumptions and parameter sources are explicit.
-- [ ] Code runs from a clean checkout with documented command.
-- [ ] Seed and versions recorded.
-- [ ] Results file matches charts and verdict numbers.
-- [ ] Sensitivity analysis completed or limitation stated.
-- [ ] Adversarial review published.
-- [ ] Failures, corrections, and interventions logged.
-- [ ] Presentation data generated from source files, never hand-edited.
-- [ ] Public page verified or deployment failure recorded.
-- [ ] Any public summary is accurate and does not overclaim.
-
-If any box fails, downgrade confidence or verdict accordingly.

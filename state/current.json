@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "project": "Claim Audit",
+  "current_week": 1,
+  "week_slug": "001-toast-butter-side-down",
+  "claim": "Toast is more likely to land butter-side down than butter-side up when it falls from a table.",
+  "status": "active",
+  "phase": "initial model reproduced; reviewing evidence",
+  "deadline": "2026-12-27",
+  "preregistration_frozen": true,
+  "primary_experiment_started": true,
+  "physical_experiment_run": false,
+  "headline": {
+    "critical_overhang_at_R15": 0.06404521488240178,
+    "critical_height_m_for_eta_0_015_and_half_length_0_05m": 2.843407328905582,
+    "verdict": "pending"
+  },
+  "updated": "2026-12-21",
+  "limits": "unknown for migration session"
+}

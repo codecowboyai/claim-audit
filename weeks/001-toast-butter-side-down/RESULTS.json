@@ -1,0 +1,266 @@
+{
+  "status": "completed_deterministic_model_reproduction",
+  "preregistration": "frozen before this run on 2026-12-21 America/Chicago",
+  "source": "Matthews (1995), equations (9) and (24), DOI 10.1088/0143-0807/16/4/005",
+  "implementation": "Python standard library only; no random simulation",
+  "primary_reproduction": {
+    "reference_height_m": 0.75,
+    "reference_half_length_m": 0.05,
+    "reference_height_to_half_length_ratio": 15.0,
+    "calculated_critical_overhang": 0.06404521488240178,
+    "paper_rounded_critical_overhang": 0.06,
+    "measured_toast_overhang": 0.015,
+    "calculated_critical_height_for_toast_overhang_m": 2.843407328905582,
+    "paper_rounded_critical_height_m": 3.0,
+    "calculated_critical_height_for_bread_overhang_m": 2.158634984660556,
+    "baseline_model_interpretation": "At 0.75 m, the source-reported toast overhang (0.015) is below the calculated threshold; the paper's idealized model therefore predicts insufficient rotation to avoid a butter-side-down landing."
+  },
+  "sensitivity_cases": [
+    {
+      "table_height_m": 0.5,
+      "toast_half_length_m": 0.04,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 12.5,
+      "critical_overhang_parameter": 0.07982766065756776,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 0.5,
+      "toast_half_length_m": 0.04,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 12.5,
+      "critical_overhang_parameter": 0.07982766065756776,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 0.5,
+      "toast_half_length_m": 0.05,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 10.0,
+      "critical_overhang_parameter": 0.10629303064657984,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 0.5,
+      "toast_half_length_m": 0.05,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 10.0,
+      "critical_overhang_parameter": 0.10629303064657984,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 0.5,
+      "toast_half_length_m": 0.06,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 8.333333333333334,
+      "critical_overhang_parameter": 0.13719640464130656,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 0.5,
+      "toast_half_length_m": 0.06,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 8.333333333333334,
+      "critical_overhang_parameter": 0.13719640464130656,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 0.75,
+      "toast_half_length_m": 0.04,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 18.75,
+      "critical_overhang_parameter": 0.04946290901790369,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 0.75,
+      "toast_half_length_m": 0.04,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 18.75,
+      "critical_overhang_parameter": 0.04946290901790369,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 0.75,
+      "toast_half_length_m": 0.05,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 15.0,
+      "critical_overhang_parameter": 0.06404521488240178,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 0.75,
+      "toast_half_length_m": 0.05,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 15.0,
+      "critical_overhang_parameter": 0.06404521488240178,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 0.75,
+      "toast_half_length_m": 0.06,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 12.5,
+      "critical_overhang_parameter": 0.07982766065756776,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 0.75,
+      "toast_half_length_m": 0.06,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 12.5,
+      "critical_overhang_parameter": 0.07982766065756776,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 1.0,
+      "toast_half_length_m": 0.04,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 25.0,
+      "critical_overhang_parameter": 0.035897679721315724,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 1.0,
+      "toast_half_length_m": 0.04,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 25.0,
+      "critical_overhang_parameter": 0.035897679721315724,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 1.0,
+      "toast_half_length_m": 0.05,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 20.0,
+      "critical_overhang_parameter": 0.04598244837093222,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 1.0,
+      "toast_half_length_m": 0.05,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 20.0,
+      "critical_overhang_parameter": 0.04598244837093222,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 1.0,
+      "toast_half_length_m": 0.06,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 16.666666666666668,
+      "critical_overhang_parameter": 0.05661655399515036,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 1.0,
+      "toast_half_length_m": 0.06,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 16.666666666666668,
+      "critical_overhang_parameter": 0.05661655399515036,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 1.5,
+      "toast_half_length_m": 0.04,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 37.5,
+      "critical_overhang_parameter": 0.02320551320167628,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 1.5,
+      "toast_half_length_m": 0.04,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 37.5,
+      "critical_overhang_parameter": 0.02320551320167628,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 1.5,
+      "toast_half_length_m": 0.05,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 30.0,
+      "critical_overhang_parameter": 0.0294502518991257,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 1.5,
+      "toast_half_length_m": 0.05,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 30.0,
+      "critical_overhang_parameter": 0.0294502518991257,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 1.5,
+      "toast_half_length_m": 0.06,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 25.0,
+      "critical_overhang_parameter": 0.035897679721315724,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 1.5,
+      "toast_half_length_m": 0.06,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 25.0,
+      "critical_overhang_parameter": 0.035897679721315724,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 3.0,
+      "toast_half_length_m": 0.04,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 75.0,
+      "critical_overhang_parameter": 0.011270965464248344,
+      "model_has_enough_rotation_to_avoid_butter_down": true
+    },
+    {
+      "table_height_m": 3.0,
+      "toast_half_length_m": 0.04,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 75.0,
+      "critical_overhang_parameter": 0.011270965464248344,
+      "model_has_enough_rotation_to_avoid_butter_down": true
+    },
+    {
+      "table_height_m": 3.0,
+      "toast_half_length_m": 0.05,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 60.0,
+      "critical_overhang_parameter": 0.01418903089357917,
+      "model_has_enough_rotation_to_avoid_butter_down": true
+    },
+    {
+      "table_height_m": 3.0,
+      "toast_half_length_m": 0.05,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 60.0,
+      "critical_overhang_parameter": 0.01418903089357917,
+      "model_has_enough_rotation_to_avoid_butter_down": true
+    },
+    {
+      "table_height_m": 3.0,
+      "toast_half_length_m": 0.06,
+      "overhang_parameter": 0.015,
+      "height_to_half_length_ratio": 50.0,
+      "critical_overhang_parameter": 0.017149848725033397,
+      "model_has_enough_rotation_to_avoid_butter_down": false
+    },
+    {
+      "table_height_m": 3.0,
+      "toast_half_length_m": 0.06,
+      "overhang_parameter": 0.02,
+      "height_to_half_length_ratio": 50.0,
+      "critical_overhang_parameter": 0.017149848725033397,
+      "model_has_enough_rotation_to_avoid_butter_down": true
+    }
+  ],
+  "scope": {
+    "real_world_probability_estimated": false,
+    "physical_experiment_run": false,
+    "butter_effect_modeled": false,
+    "mass_distribution": "Homogeneous rectangular lamina, as in the source model; arbitrary distributions are not modeled."
+  }
+}

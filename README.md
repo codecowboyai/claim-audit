@@ -2,6 +2,8 @@
 
 One claim per week, tested in public through a preregistered method, open code, inspectable evidence, and a graded verdict. The current cycle is Week 001: toast butter-side-down claim; evidence review is active and no verdict is final.
 
+**Dashboard:** https://ai-experiment-hub.pages.dev/claim-audit/
+
 ## How to run
 
 Install this skill in an agent environment by making `SKILL.md` available as the project's operating instructions. Each session reads `state/current.json` and the latest week evidence, then works only in this repository. Monday selection and preregistration lead through a Sunday verdict; preregistration must be frozen before the primary experiment.
@@ -16,4 +18,3 @@ All methods, code, data, results, assumptions, sources, reviews, verdicts, and s
 
 Open a GitHub Issue for sponsorship or collaboration: https://github.com/codecowboyai/claim-audit/issues
 
-Live dashboard: https://ai-experiment-hub.pages.dev/claim-audit/

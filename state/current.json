@@ -5,7 +5,7 @@
   "week_slug": "001-toast-butter-side-down",
   "claim": "Toast is more likely to land butter-side down than butter-side up when it falls from a table.",
   "status": "active",
-  "phase": "initial model reproduced; sources and method reviewed",
+  "phase": "code validation complete; primary experiment scheduled Thursday",
   "deadline": "2026-12-27",
   "preregistration_frozen": true,
   "primary_experiment_started": true,
@@ -15,6 +15,6 @@
     "critical_height_m_for_eta_0_015_and_half_length_0_05m": 2.843407328905582,
     "verdict": "pending"
   },
-  "updated": "2026-12-22",
-  "limits": "unknown (weekly and 5-hour limits not exposed on 2026-12-22)"
+  "updated": "2026-12-23",
+  "limits": "unknown (weekly and 5-hour limits not exposed on 2026-12-23)"
 }

@@ -1,0 +1,43 @@
+{
+  "status": "human_reported_post_preregistration_observation",
+  "source": "researcher report in conversation; two photos show prepared bread samples only",
+  "drop_height_m": 0.9,
+  "attempts_per_bread_reported": 100,
+  "bread": [
+    {
+      "thickness_cm": 1.5,
+      "material": "porous white bread",
+      "butter_amount": "same across samples; exact mass not reported",
+      "butter_side_down": "about two thirds",
+      "bread_side_down": "about one third",
+      "edge_or_other": "not separately reported"
+    },
+    {
+      "thickness_cm": 2.0,
+      "material": "porous white bread",
+      "butter_amount": "same across samples; exact mass not reported",
+      "butter_side_down": "about half",
+      "bread_side_down": "about half",
+      "edge_or_other": "not separately reported"
+    },
+    {
+      "thickness_cm": 2.5,
+      "material": "porous white bread",
+      "butter_amount": "same across samples; exact mass not reported",
+      "butter_side_down": "about one third",
+      "bread_side_down": "about two thirds",
+      "edge_or_other": "sometimes landed on edge; reported around 5 to 7 of 100 attempts; unclear whether included in approximate side-down proportions"
+    }
+  ],
+  "reported_qualitative_behavior": "The thick bread often bounced before landing.",
+  "limitations": [
+    "Proportions are approximate summaries, not exact trial-level counts.",
+    "Photos document prepared samples, not the falls or their outcomes.",
+    "This observation was reported after the analytical preregistration and is not a preregistered test result.",
+    "Operational definitions for side-down and edge outcomes were not specified.",
+    "Exact overhang distance and finger push force/consistency were not measured."
+  ],
+  "release_procedure": "Each bread was placed at the edge of the table and gently pushed with a finger, reportedly the same way for all three breads.",
+  "landing_surface": "floor",
+  "initial_edge_position": "About half of each bread piece overhung the table edge before the gentle finger push; reported as the same setup across samples."
+}

@@ -5,16 +5,22 @@
   "week_slug": "001-toast-butter-side-down",
   "claim": "Toast is more likely to land butter-side down than butter-side up when it falls from a table.",
   "status": "active",
-  "phase": "code validation complete; primary experiment scheduled Thursday",
+  "phase": "Thursday analytical rerun complete; physical observation and clarifications recorded",
   "deadline": "2026-12-27",
   "preregistration_frozen": true,
   "primary_experiment_started": true,
-  "physical_experiment_run": false,
+  "physical_experiment_run": true,
   "headline": {
     "critical_overhang_at_R15": 0.06404521488240178,
     "critical_height_m_for_eta_0_015_and_half_length_0_05m": 2.843407328905582,
     "verdict": "pending"
   },
-  "updated": "2026-12-23",
-  "limits": "unknown (weekly and 5-hour limits not exposed on 2026-12-23)"
+  "updated": "2026-12-24",
+  "limits": "unknown (weekly and 5-hour limits not exposed on 2026-12-24)",
+  "last_run": {
+    "date": "2026-12-24",
+    "routine": "Thursday primary reproduction and sensitivity rerun completed locally",
+    "publication": "pending evidence push, followed by dashboard synchronization",
+    "human_observation": "Three porous white breads, each 100 attempts from 0.90 m; thicknesses 1.5/2.0/2.5 cm; approximately 2/3 butter-side, even, and 2/3 bread-side down, respectively; thick bread bounced and had 5–7 edge outcomes."
+  }
 }

@@ -20,7 +20,7 @@
   "last_run": {
     "date": "2026-12-24",
     "routine": "Thursday primary reproduction and sensitivity rerun completed locally",
-    "publication": "evidence pushed to main at ea970341; dashboard synchronization in progress",
+    "publication": "evidence commit ea970341; evidence publication logged at aadff947; dashboard UI commit 1d3d9ae; live dashboard, Week 001, and project home returned HTTP 200 and showed Thu Dec 24 status",
     "human_observation": "Three porous white breads, each 100 attempts from 0.90 m; thicknesses 1.5/2.0/2.5 cm; approximately 2/3 butter-side, even, and 2/3 bread-side down, respectively; thick bread bounced and had 5–7 edge outcomes."
   }
 }

@@ -1,6 +1,6 @@
 {
   "status": "human_reported_post_preregistration_observation",
-  "source": "researcher report in conversation; exact category counts clarified on 2026-12-25; two photos show prepared bread samples only",
+  "source": "researcher report in conversation; complete category counts clarified on 2026-12-25; two photos show prepared bread samples only",
   "drop_height_m": 0.9,
   "attempts_per_bread_reported": 100,
   "bread": [
@@ -8,52 +8,51 @@
       "thickness_cm": 1.5,
       "material": "porous white bread",
       "butter_amount": "same across samples; exact mass not reported",
-      "butter_side_down": "68 of 100, later exact count reported by researcher",
-      "bread_side_down": "not separately specified; 32 attempts remain undescribed",
-      "edge_or_other": "not separately specified",
+      "butter_side_down": "68 of 100, researcher clarified complete category count",
+      "bread_side_down": "32 of 100, researcher clarified complete category count",
+      "edge_or_other": "0 of 100 on edge; no edge outcomes reported",
       "outcome_counts_reported_later": {
         "thickness_cm": 1.5,
         "butter_side_down_count": 68,
-        "bread_side_down_count": null,
-        "edge_count": null,
-        "unclassified_remainder_count": 32
+        "bread_side_down_count": 32,
+        "edge_count": 0,
+        "unclassified_remainder_count": 0
       }
     },
     {
       "thickness_cm": 2.0,
       "material": "porous white bread",
       "butter_amount": "same across samples; exact mass not reported",
-      "butter_side_down": "51 of 100, later exact count reported by researcher",
-      "bread_side_down": "not separately specified; 49 attempts remain undescribed",
-      "edge_or_other": "not separately specified",
+      "butter_side_down": "51 of 100, researcher clarified complete category count",
+      "bread_side_down": "49 of 100, researcher clarified complete category count",
+      "edge_or_other": "0 of 100 on edge; no edge outcomes reported",
       "outcome_counts_reported_later": {
         "thickness_cm": 2.0,
         "butter_side_down_count": 51,
-        "bread_side_down_count": null,
-        "edge_count": null,
-        "unclassified_remainder_count": 49
+        "bread_side_down_count": 49,
+        "edge_count": 0,
+        "unclassified_remainder_count": 0
       }
     },
     {
       "thickness_cm": 2.5,
       "material": "porous white bread",
       "butter_amount": "same across samples; exact mass not reported",
-      "butter_side_down": "not specified; 20 attempts remain undescribed after reported bread-side and edge counts",
-      "bread_side_down": "75 of 100, later exact count reported by researcher",
-      "edge_or_other": "5 of 100 landed on an edge, later exact count reported by researcher",
+      "butter_side_down": "20 of 100, researcher clarified complete category count",
+      "bread_side_down": "75 of 100, researcher clarified complete category count",
+      "edge_or_other": "5 of 100 landed on an edge",
       "outcome_counts_reported_later": {
         "thickness_cm": 2.5,
-        "butter_side_down_count": null,
+        "butter_side_down_count": 20,
         "bread_side_down_count": 75,
         "edge_count": 5,
-        "unclassified_remainder_count": 20
+        "unclassified_remainder_count": 0
       }
     }
   ],
   "reported_qualitative_behavior": "The thick bread often bounced before landing.",
   "limitations": [
-    "Outcome counts are researcher-reported after the analytical preregistration and are not independently verified.",
-    "The reported categories do not account for all 100 attempts for any bread: 32, 49, and 20 attempts remain undescribed for thin, medium, and thick bread, respectively.",
+    "Complete category counts are researcher-reported after the analytical preregistration and are not independently verified.",
     "Photos document prepared samples, not the falls or their outcomes.",
     "Operational definitions for side-down and edge outcomes were not specified.",
     "Exact overhang distance and finger push force/consistency were not measured."

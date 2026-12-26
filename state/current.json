@@ -5,7 +5,7 @@
   "week_slug": "001-toast-butter-side-down",
   "claim": "Toast is more likely to land butter-side down than butter-side up when it falls from a table.",
   "status": "active",
-  "phase": "Thursday analytical rerun complete; physical observation and clarifications recorded",
+  "phase": "Friday adversarial review complete; broad household probability unresolved",
   "deadline": "2026-12-27",
   "preregistration_frozen": true,
   "primary_experiment_started": true,
@@ -15,12 +15,13 @@
     "critical_height_m_for_eta_0_015_and_half_length_0_05m": 2.843407328905582,
     "verdict": "pending"
   },
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "limits": "unknown (weekly and 5-hour limits not exposed on 2026-12-24)",
   "last_run": {
-    "date": "2026-12-24",
-    "routine": "Thursday primary reproduction and sensitivity rerun completed locally",
-    "publication": "evidence commit ea970341; evidence publication logged at aadff947; dashboard UI commit 1d3d9ae; live dashboard, Week 001, and project home returned HTTP 200 and showed Thu Dec 24 status",
-    "human_observation": "Three porous white breads, each 100 attempts from 0.90 m; thicknesses 1.5/2.0/2.5 cm; approximately 2/3 butter-side, even, and 2/3 bread-side down, respectively; thick bread bounced and had 5–7 edge outcomes."
+    "date": "2026-12-25",
+    "routine": "Friday adversarial review complete; no headline arithmetic mismatch; canonical summary corrected",
+    "usage_limits": "unknown (weekly and 5-hour limits not exposed)",
+    "review": "Conditional model scope, grid counterexamples, physical-observation limitations, source coverage, and stale RESULTS.md wording reviewed; see weeks/001-toast-butter-side-down/FRIDAY.md",
+    "next_session": "Saturday corrections and verdict preparation"
   }
 }

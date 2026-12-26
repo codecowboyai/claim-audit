@@ -26,3 +26,7 @@ Two supplied photos show the three bread samples with butter. They document setu
 
 The idealized model supports a conditional edge-tumble mechanism at the paper’s reference setup and predicts a threshold near 2.84 m for the source-reported toast overhang. The new user-reported observation suggests bread thickness and/or bouncing may matter at 0.90 m, but approximate counts and unmeasured launch details prevent a reliable quantitative comparison. It does not establish household probability. The broad claim remains unresolved.
 
+
+## Later correction to the reported outcome counts (2026-12-25)
+
+The researcher later supplied exact category counts: thin bread (1.5 cm), 68/100 butter-side-down; medium bread (2.0 cm), 51/100 butter-side-down; thick bread (2.5 cm), 75/100 bread-side-down and 5/100 on an edge. The remaining 32, 49, and 20 attempts respectively were not described in this clarification. These counts replace the earlier approximate proportions where a specific count was supplied; they remain post-preregistration and human-reported.

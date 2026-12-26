@@ -22,6 +22,7 @@
     "routine": "Friday adversarial review complete; no headline arithmetic mismatch; canonical summary corrected",
     "usage_limits": "unknown (weekly and 5-hour limits not exposed)",
     "review": "Conditional model scope, grid counterexamples, physical-observation limitations, source coverage, and stale RESULTS.md wording reviewed; see weeks/001-toast-butter-side-down/FRIDAY.md",
-    "next_session": "Saturday corrections and verdict preparation"
+    "next_session": "Saturday corrections and verdict preparation",
+    "human_observation": "Later exact category counts: thin 68/100 butter-side-down; medium 51/100 butter-side-down; thick 75/100 bread-side-down and 5/100 edge. Remaining 32, 49, and 20 attempts were undescribed; post-preregistration, researcher-reported, not independently verified."
   }
 }

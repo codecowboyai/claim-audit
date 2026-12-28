@@ -10,6 +10,6 @@
 
 4/ Matthews also reported 300 free tosses as statistically indistinguishable from 50/50. We could not locate trial-level data and a complete protocol to reproduce those observations; free tosses are a different setup from the edge-tumble model.
 
-5/ A later researcher-reported set of 300 drops showed different outcomes across three bread thicknesses. It came after preregistration and has no independently verifiable trial record, so it is a follow-up lead, not a general probability estimate.
+5/ The later researcher-reported drops show a clear thickness pattern: butter-down led by 36 points for thin bread, by 2 for medium, then trailed by 55 for thick. Five thick-bread drops ended on an edge. These counts came after preregistration and are not independently verified.
 
 6/ Takeaway: the conditional mechanism is supported within its assumptions; the broad household claim is not decidable from this evidence. Full verdict, methods, code, and limitations: https://github.com/codecowboyai/claim-audit/blob/main/weeks/001-toast-butter-side-down/VERDICT.md

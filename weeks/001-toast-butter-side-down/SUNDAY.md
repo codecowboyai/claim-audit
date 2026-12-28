@@ -8,7 +8,7 @@ Weekly and five-hour usage telemetry was not exposed. Limits are recorded as unk
 
 Issued an **inconclusive / not decidable** verdict for the broad household claim. The preregistered deterministic reproduction supports only Matthews’s conditional edge-tumble mechanism at its stated assumptions. It supplies no distribution of household launch conditions. Matthews’s separate free-toss report lacks located trial-level data for independent reproduction; Cross (2022) remains abstract-only in this record. The post-preregistration 300-attempt physical observation is a human-reported, unverified lead with outcomes varying by bread thickness, not a representative household probability study.
 
-No arithmetic or source corrections were made. No new calculation was needed. The claim-wide result is not upgraded to supported or refuted.
+The physical report is clearer when read by thickness: among the reported 100 drops each, butter-side-down led by 36 percentage points for thin bread, by 2 points for medium bread, and trailed by 55 points for thick bread; five thick-bread attempts ended on an edge. This reversal is a descriptive pattern in a human-reported sample, not a household probability estimate. The chart and full counts are linked from the verdict. No new model calculation or source claim was added.
 
 ## Publication and verification
 

@@ -12,7 +12,7 @@ No arithmetic or source corrections were made. No new calculation was needed. Th
 
 ## Publication and verification
 
-The canonical verdict, state, and log were committed locally. The evidence push was rejected with a GitHub permission error, so no hub dashboard changes were made. Publication and live-render verification remain blocked; the exact error is recorded in the agent log.
+The canonical verdict, state, and log were committed locally. The evidence push was rejected with a GitHub permission error, so no hub dashboard changes were made. The GitHub connector also rejected evidence writes with HTTP 403 (`Resource not accessible by integration`). Publication and live-render verification remain blocked; exact errors are recorded in the agent log.
 
 ## Next step
 

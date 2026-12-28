@@ -1,0 +1,3 @@
+# Week 002 session log
+
+- 2026-12-28 10:18 America/Chicago — scheduled Monday session: weekly and five-hour usage limits were not exposed; recorded unknown and kept work small. Pulled canonical `codecowboyai/claim-audit` checkout; it was already current at start. Scored six candidates with local Python 3, rejected five with reasons, selected the birthday paradox claim at 37/40, and drafted the preregistration. No primary probability calculation or experiment run. The first attempt to invoke `python` failed because that executable is unavailable; reran successfully with `python3`. Added MONDAY.md and PREREGISTRATION.md; updated `state/current.json`. Evidence flush and dashboard synchronization remain pending.

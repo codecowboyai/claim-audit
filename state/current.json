@@ -1,29 +1,26 @@
 {
   "schema_version": 1,
   "project": "Claim Audit",
-  "current_week": 1,
-  "week_slug": "001-toast-butter-side-down",
-  "claim": "Toast is more likely to land butter-side down than butter-side up when it falls from a table.",
-  "status": "verdict_complete",
-  "phase": "Sunday verdict revised: supported, conditional for ordinary waist-height plate-slide falls",
-  "deadline": "2026-12-27",
-  "preregistration_frozen": true,
-  "primary_experiment_started": true,
-  "physical_experiment_run": true,
-  "headline": {
-    "critical_overhang_at_R15": 0.06404521488240178,
-    "critical_height_m_for_eta_0_015_and_half_length_0_05m": 2.843407328905582,
-    "verdict": "Supported, conditional for ordinary waist-height plate-slide falls; other launch conditions vary"
-  },
-  "updated": "2026-12-27",
-  "limits": "unknown (weekly and 5-hour limits not exposed on 2026-12-27)",
+  "current_week": 2,
+  "week_slug": "002-birthday-paradox-23",
+  "claim": "Under independent, uniformly distributed birthdays across 365 days, 23 people give more than a 50% chance that at least two share a birthday.",
+  "status": "preregistration_draft",
+  "phase": "Monday candidate selection complete; preregistration draft pending Tuesday source review and freeze",
+  "deadline": "2027-01-03",
+  "preregistration_frozen": false,
+  "primary_experiment_started": false,
+  "physical_experiment_run": false,
+  "headline": null,
+  "updated": "2026-12-28",
+  "limits": "unknown (weekly and 5-hour limits not exposed on 2026-12-28)",
   "last_run": {
-    "date": "2026-12-27",
-    "routine": "Sunday verdict revised after adding Matthews (2001) nationwide plate-slide evidence",
+    "date": "2026-12-28",
+    "routine": "Monday claim selection and preregistration draft",
     "usage_limits": "unknown (weekly and 5-hour limits not exposed)",
-    "verdict": "Supported, conditional for ordinary waist-height plate-slide falls; 6101/9821 reported butter-down (62.1%)",
-    "next_session": "Monday 2026-12-28: Week 002 candidate selection and preregistration",
-    "publication": "Canonical revision and presentation were pushed and remote heads verified. Public raw verdict returned HTTP 200; Cloudflare dashboard/week pages returned HTTP 403.",
-    "review": "Reviewed full Matthews (2001) article; recorded aggregate-report and protocol-deviation limitations. See EVIDENCE.md and VERDICT.md."
+    "selection": "Birthday paradox: 23 independent uniform 365-day birthdays; selected score 37/40 from six candidates.",
+    "preregistration": "Drafted, not frozen; no primary calculation or experiment run.",
+    "publication": "Pending evidence-first canonical push, followed by dashboard synchronization and live verification.",
+    "next_session": "Tuesday 2026-12-29: review sources and freeze preregistration before primary calculation.",
+    "blockers": []
   }
 }

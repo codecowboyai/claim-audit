@@ -12,7 +12,7 @@ No arithmetic or source corrections were made. No new calculation was needed. Th
 
 ## Publication and verification
 
-The canonical verdict, state, and log were committed locally. The evidence push was rejected with a GitHub permission error, so no hub dashboard changes were made. The GitHub connector also rejected evidence writes with HTTP 403 (`Resource not accessible by integration`). Publication and live-render verification remain blocked; exact errors are recorded in the agent log.
+The canonical verdict, state, and log were pushed with the configured deploy key after the default SSH identity was denied and the GitHub connector rejected writes with HTTP 403 (`Resource not accessible by integration`). The canonical remote head was verified. The hub synchronization was then pushed and its remote head verified. The public Cloudflare Pages URLs returned HTTP 403 from this environment, so rendered-page verification remains blocked; the exact outcomes are recorded in the agent log.
 
 ## Next step
 

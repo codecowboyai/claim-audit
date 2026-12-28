@@ -23,6 +23,6 @@
     "usage_limits": "unknown (weekly and 5-hour limits not exposed)",
     "verdict": "Inconclusive / not decidable from recorded evidence; conditional result is bounded to Matthews’s idealized edge-tumble assumptions.",
     "next_session": "Monday 2026-12-28: Week 002 candidate selection and preregistration",
-    "publication": "Canonical evidence commit 4f24815 and blocker log are local only. SSH push was denied to erascopia; GitHub connector blob creation returned 403 Resource not accessible by integration. Hub synchronization is blocked."
+    "publication": "Canonical verdict and Sunday evidence were pushed using the configured deploy key; remote evidence head 08267a3 was verified. Hub commit 49e3910 was pushed and verified. Live Cloudflare pages returned HTTP 403 from this environment, so rendered-page verification is blocked."
   }
 }

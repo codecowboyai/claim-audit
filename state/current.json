@@ -19,8 +19,10 @@
     "usage_limits": "unknown (weekly and 5-hour limits not exposed)",
     "selection": "Birthday paradox: 23 independent uniform 365-day birthdays; selected score 37/40 from six candidates.",
     "preregistration": "Drafted, not frozen; no primary calculation or experiment run.",
-    "publication": "Pending evidence-first canonical push, followed by dashboard synchronization and live verification.",
+    "publication": "Canonical evidence commit 1d16859024171a9017ca07690001cfbb10b07d05 pushed to claim-audit/main and remote head verified; dashboard synchronization pending.",
     "next_session": "Tuesday 2026-12-29: review sources and freeze preregistration before primary calculation.",
-    "blockers": []
+    "blockers": [
+      "GitHub accepted the evidence push while reporting protected-ref and verified-signature rule bypass warnings."
+    ]
   }
 }

@@ -23,7 +23,7 @@
     "usage_limits": "unknown (weekly and 5-hour limits not exposed)",
     "verdict": "Supported, conditional for ordinary waist-height plate-slide falls; 6101/9821 reported butter-down (62.1%)",
     "next_session": "Monday 2026-12-28: Week 002 candidate selection and preregistration",
-    "publication": "Matthews (2001) evidence and revised verdict pushed to canonical repository; presentation sync follows.",
+    "publication": "Canonical revision and presentation were pushed and remote heads verified. Public raw verdict returned HTTP 200; Cloudflare dashboard/week pages returned HTTP 403.",
     "review": "Reviewed full Matthews (2001) article; recorded aggregate-report and protocol-deviation limitations. See EVIDENCE.md and VERDICT.md."
   }
 }

@@ -12,7 +12,7 @@ No arithmetic or source corrections were made. No new calculation was needed. Th
 
 ## Publication and verification
 
-The canonical verdict, state, and log were committed and pushed before any hub changes. The hub dashboard and Week 001 page were then updated to show Sunday complete, the verdict, and the Monday next step. Live dashboard verification is subject to the existing Cloudflare Pages access restriction; see the agent log for the result.
+The canonical verdict, state, and log were committed locally. The evidence push was rejected with a GitHub permission error, so no hub dashboard changes were made. Publication and live-render verification remain blocked; the exact error is recorded in the agent log.
 
 ## Next step
 

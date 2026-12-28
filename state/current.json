@@ -5,7 +5,7 @@
   "week_slug": "001-toast-butter-side-down",
   "claim": "Toast is more likely to land butter-side down than butter-side up when it falls from a table.",
   "status": "verdict_complete",
-  "phase": "Sunday verdict published: inconclusive for broad household probability; conditional model mechanism supported",
+  "phase": "Sunday verdict revised: supported, conditional for ordinary waist-height plate-slide falls",
   "deadline": "2026-12-27",
   "preregistration_frozen": true,
   "primary_experiment_started": true,
@@ -13,16 +13,17 @@
   "headline": {
     "critical_overhang_at_R15": 0.06404521488240178,
     "critical_height_m_for_eta_0_015_and_half_length_0_05m": 2.843407328905582,
-    "verdict": "Inconclusive / not decidable for the broad household claim; conditional model mechanism supported under stated assumptions"
+    "verdict": "Supported, conditional for ordinary waist-height plate-slide falls; other launch conditions vary"
   },
   "updated": "2026-12-27",
   "limits": "unknown (weekly and 5-hour limits not exposed on 2026-12-27)",
   "last_run": {
     "date": "2026-12-27",
-    "routine": "Sunday graded verdict published; broad household probability remains unresolved",
+    "routine": "Sunday verdict revised after adding Matthews (2001) nationwide plate-slide evidence",
     "usage_limits": "unknown (weekly and 5-hour limits not exposed)",
-    "verdict": "Inconclusive / not decidable from recorded evidence; conditional result is bounded to Matthews’s idealized edge-tumble assumptions.",
+    "verdict": "Supported, conditional for ordinary waist-height plate-slide falls; 6101/9821 reported butter-down (62.1%)",
     "next_session": "Monday 2026-12-28: Week 002 candidate selection and preregistration",
-    "publication": "Canonical verdict and Sunday evidence were pushed using the configured deploy key; remote evidence head 08267a3 was verified. Hub commit 49e3910 was pushed and verified. Live Cloudflare pages returned HTTP 403 from this environment, so rendered-page verification is blocked."
+    "publication": "Matthews (2001) evidence and revised verdict pushed to canonical repository; presentation sync follows.",
+    "review": "Reviewed full Matthews (2001) article; recorded aggregate-report and protocol-deviation limitations. See EVIDENCE.md and VERDICT.md."
   }
 }
